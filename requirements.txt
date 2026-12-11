@@ -1,0 +1,17 @@
+# Data manipulation and numerical computing
+pandas
+numpy
+
+# Analytical SQL engine
+duckdb
+
+# Visualization
+matplotlib
+seaborn
+
+# Testing
+pytest
+
+# Notebook environment
+jupyter
+ipykernel

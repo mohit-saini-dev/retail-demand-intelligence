@@ -20,5 +20,5 @@ This directory contains the datasets used throughout the project.
 
 The project uses the Walmart M5 Forecasting competition dataset.
 
-Dataset access instructions and file-level documentation will be added
-during the data acquisition and profiling stages.
+See [the M5 Dataset Acquisition Guide](../docs/data-acquisition.md)
+for download instructions and the expected source files.

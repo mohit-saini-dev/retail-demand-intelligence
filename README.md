@@ -24,7 +24,11 @@ decisions while considering inventory costs and service-level trade-offs.
 
 ## Dataset
 
-The project uses the Walmart M5 Forecasting competition dataset.
+The project uses the
+[Walmart M5 Forecasting competition dataset](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data).
+
+See the [M5 Dataset Acquisition Guide](docs/data-acquisition.md)
+for download instructions and expected source files.
 
 The dataset contains historical sales and supporting calendar and price
 information. It does not provide complete ground-truth records of actual
@@ -68,20 +72,24 @@ retail-demand-intelligence/
 ├── src/
 │   └── retail_demand/
 └── tests/
-
-
 ```
 
 ## Project Status
 
 **Status:** Initial setup
 
-The repository currently contains the project structure. Dataset profiling, analysis, forecasting, simulation, and reporting are planned development stages.
+The repository currently contains the project structure and initial
+documentation. Dataset profiling, analysis, forecasting, simulation,
+and reporting are planned development stages.
 
 ## Reproducibility
 
-Raw competition data and generated datasets will not be committed to Git. Project instructions and data-access details will be documented as the workflow develops.
+Raw competition data and generated datasets will not be committed to Git.
+Project instructions and data-access details are documented as the
+workflow develops.
 
 ## Disclaimer
 
-This is an independent analytical project. Simulated inventory outcomes are exploratory estimates based on explicitly documented assumptions, not actual Walmart operational results.
+This is an independent analytical project. Simulated inventory outcomes
+are exploratory estimates based on explicitly documented assumptions,
+not actual Walmart operational results.
